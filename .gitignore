@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+.pytest_cache/
+
+# Local runtime
+.env
+.env.*
+!.env.example
+logs/
+output/
+updated/
+tmp/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated/binary documents
+教案/
+项目要总结内容.txt
+app/import_process/导入过程记录文档.txt
+deep_search_pro/项目步骤
+deep_search_pro/tools/test_session_123/
+*.docx
+*.pdf
+*.zip
+
+# Model/data artifacts
+models/
+volumes/
+data/
+*.bin
+*.pt
+*.onnx
+*.safetensors
